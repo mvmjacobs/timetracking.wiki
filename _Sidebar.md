@@ -1,5 +1,5 @@
-* ## [Commands](https://github.com/mvmjacobs/timetracking/wiki)
-  * [Start](https://github.com/mvmjacobs/timetracking/wiki/start)
+## [Commands](https://github.com/mvmjacobs/timetracking/wiki)
+  ### [Start](https://github.com/mvmjacobs/timetracking/wiki/start)
   * [Pause](https://github.com/mvmjacobs/timetracking/wiki/pause)
   * [Finish](https://github.com/mvmjacobs/timetracking/wiki/finish)
   * [List](https://github.com/mvmjacobs/timetracking/wiki/list)
