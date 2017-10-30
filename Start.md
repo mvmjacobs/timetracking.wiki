@@ -1,4 +1,3 @@
-# Start
 You can start a task running the following command:
 
 ```
